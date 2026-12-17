@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/hero-villain-dataset-evaluation.iml" filepath="$PROJECT_DIR$/.idea/hero-villain-dataset-evaluation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/hero-villain-dataset.iml" filepath="$PROJECT_DIR$/.idea/hero-villain-dataset.iml" />
     </modules>
   </component>
 </project>
